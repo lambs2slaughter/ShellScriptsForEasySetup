@@ -1,0 +1,1 @@
+npm init -y && npm install -D express && npm install -D nodemon
